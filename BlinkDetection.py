@@ -25,7 +25,7 @@ def calculate_EAR(eye):
 # =========================
 # CONFIG
 # =========================
-BLINK_THRESH = 0.21
+BLINK_THRESH = 0.25
 SUCC_FRAMES = 2   #We are only trying to capture slow blinks
 DROWSY_TIME = 2  # seconds
 
